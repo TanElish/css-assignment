@@ -1,0 +1,55 @@
+/* Step 3: Body tag styling (Font family and font size) */
+body {
+  font-family: Arial, sans-serif;
+  font-size: 16px;
+  background-color: #f4f4f9;
+  color: #222222;
+  margin: 0;
+  padding: 0;
+}
+
+/* Step 4: Header tag styling (Background color) */
+header {
+  background-color: #1a365d;
+  color: #ffffff;
+  padding: 20px;
+}
+
+/* Step 5: Nav tag styling (Background color) */
+nav {
+  background-color: #2b6cb0;
+  padding: 10px;
+}
+
+/* Step 6: Main tag styling (Background color and font size) */
+main {
+  background-color: #ffffff;
+  font-size: 18px;
+  padding: 20px;
+}
+
+/* Step 7: Footer tag styling (Background color) */
+footer {
+  background-color: #1a365d;
+  color: #ffffff;
+  padding: 15px;
+  text-align: center;
+}
+
+/* Step 8: Li tag styling (Display and width properties) */
+li {
+  display: inline-block;
+  width: 120px;
+}
+
+/* Step 9: H1 tag styling (Text alignment, font family, and color) */
+h1 {
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #ffffff;
+}
+
+/* Step 10: P tag styling (Line height property) */
+p {
+  line-height: 1.6;
+}
